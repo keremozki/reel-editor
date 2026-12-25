@@ -1,0 +1,12 @@
+# private: your videos, transcripts, file list and preferences
+jobs/
+sheets/
+library.json
+RULES.md
+settings.local.json
+
+.venv/
+__pycache__/
+*.mp4
+*.mov
+*.wav

@@ -1,0 +1,11 @@
+[project]
+name = "reel-editor"
+version = "0.1.0"
+description = "Raw talking take in, edited vertical reel out"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "faster-whisper",
+    "numpy",
+    "pillow>=13.0.0",
+    "pillow-heif>=1.9.0",
+]
