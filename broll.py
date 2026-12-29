@@ -277,7 +277,7 @@ def grid_card(x, t, W, accent):
 
 def over_frames(x, n, cfg):
     """Card or icon with transparency. Returns its box on screen and its frames."""
-    W, H, fps = cfg["width"], cfg["height"], cfg["fps"]; icon = x["as"] in ("left", "right"); src = None
+    W, H, fps = cfg["width"], cfg["height"], cfg["fps"]; icon = x["as"] in ("left", "right") or bool(x.get("icon")); src = None
     accent = ImageColor.getrgb(cfg["accent"]); draw = {"stat": stat_card, "grid": grid_card}.get(next((k for k in ("stat", "grid") if k in x), None))
     if draw: w, h = draw(x, 9, W, accent).size
     else:
